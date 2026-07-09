@@ -18,5 +18,7 @@ __pycache__/
 .streamlit/secrets.toml
 
 # Model files (optional)
-*.pkl
 *.joblib
+
+#Dataset
+data/
